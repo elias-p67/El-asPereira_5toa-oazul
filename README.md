@@ -1,6 +1,5 @@
 # El-asPereira_5toa-oazul
-Aquí tienes la paráfrasis actualizada con el cambio solicitado:
-Datos de Tinkercad y primer circuito Arduino
+
 Bullet Usuario y correo: Elias.pantar@gmail.com
 Bullet Conexiones: Un pulsador en el pin 2 (con resistencia interna INPUT_PULLUP), un interruptor deslizante en el pin 3, un grupo de 6 LEDs en el pin 8, un LED verde en el pin 9 y un LED azul en el pin 10.
 Bullet Bloque 1 (6 LEDs con millis()): Al pulsar el botón, se activa un ciclo sin pausas bloqueantes (delay). Alterna cada 8 segundos entre una fase de parpadeo rápido (cambiando de estado cada 300 ms) y una fase en la que permanecen apagados.
@@ -24,3 +23,5 @@ Bullet Funcionamiento por pulsaciones (detección de flanco con antirrebote de 5
 1. Primera pulsación: Apaga el LED amarillo, enciende el azul y mueve el servo a 180°.
 2. Segunda pulsación: Mueve el servo a 0°, apaga el LED azul y enciende el naranja.
 3. Tercera pulsación: Regresa el servo a 90°, apaga el LED naranja, vuelve a encender el amarillo y reinicia el contador a 0.
+
+4. metas: prestar más atención a la clase y a las instrucciones de las actividades para tener mejor desempeño.
